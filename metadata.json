@@ -1,0 +1,6 @@
+{
+  "name": "TechQuest",
+  "description": "Interactive Technology Laboratory for learning software engineering through visual explanations, interactive experiments, and engineering challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
